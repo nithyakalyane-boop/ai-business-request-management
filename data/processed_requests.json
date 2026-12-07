@@ -1,0 +1,57 @@
+[
+    {
+        "original_request": "My laptop is not working and I cannot access company files. I have a client presentation tomorrow.",
+        "summary": "I am unable to access company files due to my laptop malfunctioning, and I have a client presentation scheduled for tomorrow. Urgent assistance is needed to resolve this issue as soon as possible.",
+        "classification": {
+            "category": "IT",
+            "priority": "High",
+            "department": "IT Support",
+            "expected_action": "Provide immediate technical assistance to resolve laptop issues for client presentation."
+        },
+        "request_id": 101
+    },
+    {
+        "original_request": "I need to update my bank account details for monthly salary processing.",
+        "summary": "I urgently need to update my bank account details to ensure the timely processing of my monthly salary. Please let me know the necessary steps to complete this update as soon as possible. Thank you.",
+        "classification": {
+            "category": "HR",
+            "priority": "Medium",
+            "department": "Human Resources/ Payroll",
+            "expected_action": "Update bank account details for salary processing."
+        },
+        "request_id": 102
+    },
+    {
+        "original_request": "I would like to request vacation leave for five working days next month.",
+        "summary": "I am requesting vacation leave for five working days next month. Please let me know if this can be accommodated at your earliest convenience. Thank you.",
+        "classification": {
+            "category": "HR",
+            "priority": "Low",
+            "department": "Human Resources/ Payroll",
+            "expected_action": "Process the vacation leave request"
+        },
+        "request_id": 103
+    },
+    {
+        "original_request": "The office printer is not working and employees cannot print important documents.",
+        "summary": "The office printer is malfunctioning, causing disruptions for employees unable to print essential documents. Prompt resolution is critical to maintain productivity and ensure that necessary materials are printed without further delay.",
+        "classification": {
+            "category": "IT",
+            "priority": "Medium",
+            "department": "IT Support",
+            "expected_action": "Send a technician to troubleshoot and resolve the printer issue immediately."
+        },
+        "request_id": 104
+    },
+    {
+        "original_request": "I need reimbursement for travel expenses from my recent business trip.",
+        "summary": "I am requesting reimbursement for travel expenses incurred during my recent business trip. Timely processing of this request is essential, and I appreciate your prompt attention to this matter.",
+        "classification": {
+            "category": "Finance",
+            "priority": "Low",
+            "department": "Finance",
+            "expected_action": "Process reimbursement request for travel expenses"
+        },
+        "request_id": 105
+    }
+]

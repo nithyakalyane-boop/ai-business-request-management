@@ -1,0 +1,55 @@
+
+PRIORITY CLASSIFICATION RULES:
+
+Classify each business request using the following criteria.
+
+1. HIGH:
+- Critical technical issues preventing employees from performing essential work.
+- Employees cannot access important company files, systems, or applications.
+- Issues involving urgent deadlines, client presentations, or customer commitments.
+- Requests that significantly disrupt business operations.
+- Issues requiring immediate attention to prevent business impact.
+
+2. MEDIUM:
+- Important requests that require attention but do not immediately disrupt business operations.
+- Employee account updates, payroll changes, and administrative requests.
+- Office equipment issues affecting productivity but without an immediate critical deadline.
+- Requests that should be resolved within a reasonable timeframe.
+
+3. LOW:
+- General inquiries and non-urgent requests.
+- Routine vacation or leave requests submitted well in advance.
+- Requests that do not affect immediate business operations.
+- Minor improvements or informational requests.
+
+IMPORTANT PRIORITY RULES:
+- Always consider urgency, business impact, and deadlines.
+- If an employee cannot access essential work resources and has an imminent deadline, classify the request as HIGH.
+- Do not classify a request as LOW simply because the request contains polite language.
+- A client presentation or important business deadline scheduled for the next day should increase urgency.
+- Do not automatically assign HIGH to every technical issue.
+- Return only one priority: HIGH, MEDIUM, or LOW.
+
+
+
+PRIORITY CLASSIFICATION EXAMPLES:
+
+Example 1:
+Request: My laptop is not working and I cannot access company files. I have a client presentation tomorrow.
+Priority: HIGH
+
+Example 2:
+Request: I need to update my bank account details for monthly salary processing.
+Priority: MEDIUM
+
+Example 3:
+Request: I would like to request vacation leave for five working days next month.
+Priority: LOW
+
+Example 4:
+Request: The office printer is not working and employees cannot print important documents.
+Priority: MEDIUM
+
+Example 5:
+Request: Our company application is down and employees cannot process customer orders.
+Priority: HIGH

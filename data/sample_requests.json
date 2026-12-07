@@ -1,0 +1,23 @@
+
+[
+    {
+        "request_id": 101,
+        "request_text": "My laptop is not working and I cannot access company files. I have a client presentation tomorrow."
+    },
+    {
+        "request_id": 102,
+        "request_text": "I need to update my bank account details for monthly salary processing."
+    },
+    {
+        "request_id": 103,
+        "request_text": "I would like to request vacation leave for five working days next month."
+    },
+    {
+        "request_id": 104,
+        "request_text": "The office printer is not working and employees cannot print important documents."
+    },
+    {
+        "request_id": 105,
+        "request_text": "I need reimbursement for travel expenses from my recent business trip."
+    }
+]
