@@ -12,7 +12,7 @@ def classify_request(request_text: str) -> dict:
     Analyze the following business request carefully:
 
     {request_text}
-    
+
     CLASSIFICATION RULES:
     1. CATEGORY:
     - IT: HArdware, Software, laptop, printer, network issues.
@@ -20,15 +20,15 @@ def classify_request(request_text: str) -> dict:
     -Finance : Reimbursments, invoices, payments, budgets.
     -Operations: General business operations.
     -Other: Requests outside these categories.
-    
+
     2.DEPARTMENT:
     -IT ->IT Support
     -HR -> Human Resources/ Payroll
     -Finance -> Finance
     -Operations -> Operations
-    
 
-    
+
+
     3. PRIORITY:
 
     - High:
@@ -61,10 +61,10 @@ def classify_request(request_text: str) -> dict:
         "department": "Responsible department",
         "expected_action": "Recommended next action"
     }}
-    
+
     Ensure the category and department are consistent.
     """
-    
+
     response = client.responses.create(
         model=OPENAI_MODEL,
         input=[
@@ -80,17 +80,17 @@ def classify_request(request_text: str) -> dict:
         text={"format": {"type": "json_object"}},
         max_output_tokens=300
     )
-   
+
 
     result = json.loads(response.output_text)
-    
-   
+
+
     if not isinstance(result,dict):
         raise ValueError("OpenAI returned JSON, but it is not a dictionary.")
 
     return result
 
-    
+
 
 def determine_priority(request_text, ai_priority="Low"):
     """
@@ -128,9 +128,9 @@ def determine_priority(request_text, ai_priority="Low"):
 
     if has_deadline and has_critical_issue:
         return "High"
-    
+
     #Medium priority conditions
-    
+
     medium_keywords = [
         "bank account details",
         "salary processing",
@@ -140,11 +140,11 @@ def determine_priority(request_text, ai_priority="Low"):
         "employees cannot print",
         "important documents"
     ]
-    
+
     has_medium_issue = any(
         keyword in text for keyword in medium_keywords
     )
-    
+
     if has_medium_issue:
         return "Medium"
 
@@ -156,7 +156,7 @@ def determine_priority(request_text, ai_priority="Low"):
 
     return "Medium"
 
-        
+
     high_keywords = [
             "urgent",
             "immedietly",
@@ -172,13 +172,13 @@ def determine_priority(request_text, ai_priority="Low"):
             "employees cannot",
             "business operations"
     ]
-        
+
     if any(keyword in text for keyword in high_keywords):
         return "High"
-        
+
     if any(keyword in text for keyword in medium_keywords):
         return "Medium"
-        
+
     return "Low"
 
 

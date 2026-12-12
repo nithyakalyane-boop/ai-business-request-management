@@ -20,3 +20,9 @@ class ProcessedRequest(BaseModel):
     original_request: str
     summary: str
     classification: ClassificationResult
+
+
+class SavedRequest(ProcessedRequest):
+    request_id: int
+    status : str
+    created_at: str
